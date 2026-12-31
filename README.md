@@ -2,20 +2,22 @@
 
 **AI Evaluation & QA Specialist** · Jos, Nigeria
 
-I evaluate AI systems for accuracy, safety, instruction-following, and rubric compliance. My background combines computer science, advanced AI training, and medical studies in progress — a useful mix for general, multimodal, and biomedical AI evaluation.
+I evaluate AI systems for accuracy, safety, instruction-following, and rubric compliance. My background combines computer science, advanced AI training, and medical studies in progress — a useful mix for general, multimodal, and biomedical AI evaluation. I also write Python tooling for dataset validation, annotation QA, rubric scoring, and prompt testing.
 
 - 🔭 **Current focus:** AI evaluation, annotation QA, rubric auditing, multimodal QA, and biomedical / medical AI safety evaluation
 - 🎓 **Education:** BSc Computer Science · Diploma in Advanced AI Training, Jos (2022–2023) · MBBS in progress
 - 🧪 **Platform experience:** Turing · iMerit · TELUS Digital · Appen · Mercor
+- 💻 **Coding:** Python — dataset validation, annotation QA metrics, LLM rubric scoring, prompt testing (see toolkit below)
 - ⏱️ **Availability:** 40+ hours per week for remote AI evaluation and QA work
 - 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/victor-chukwuma-143141449/)
 
-## Portfolio sample tasks
+## Portfolio sample tasks & code
 
 All samples below are anonymized and synthetic. They contain no confidential, client, platform, or patient material.
 
 | Sample | What it demonstrates |
 |---|---|
+| [Python AI Evaluation & QA Toolkit](https://github.com/Chim-nonso/python-ai-evaluation-qa-toolkit) | **Code:** dataset validation, annotation QA / Cohen's kappa, weighted LLM rubric scoring with a safety gate, prompt-testing checkers and injection flagging, unit tests |
 | [Annotation QA & Rubric Audit](https://github.com/Chim-nonso/annotation-qa-rubric-audit) | Rubric design, edge-case adjudication, inter-rater consistency checks, and audit trails |
 | [Multimodal QA & Prompt-Injection Security](https://github.com/Chim-nonso/multimodal-qa-prompt-injection-security) | Image–text consistency checks, visual grounding, and prompt-injection / instruction-hierarchy testing |
 | [Biomedical AI Evaluation & Medical Safety](https://github.com/Chim-nonso/biomedical-ai-evaluation-medical-safety) | Medical AI safety review, clinical-accuracy checks, escalation and disclaimer assessment |
@@ -28,6 +30,7 @@ All samples below are anonymized and synthetic. They contain no confidential, cl
 - **Multimodal evaluation:** image–text alignment, OCR and visual-detail verification, cross-modal contradiction detection
 - **AI safety & security:** prompt-injection testing, instruction hierarchy, refusal and safe-completion assessment
 - **Biomedical evaluation:** medical terminology, clinical reasoning checks, safety escalation, uncertainty communication
+- **Python:** data validation (JSONL/CSV), agreement metrics, scoring pipelines, deterministic test checkers, unit testing
 
 ## How I work
 
