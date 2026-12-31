@@ -9,6 +9,18 @@ I evaluate AI systems for accuracy, safety, instruction-following, and rubric co
 - 🧪 **Platform experience:** Turing · iMerit · TELUS Digital · Appen · Mercor
 - 💻 **Coding:** Python — dataset validation, annotation QA metrics, LLM rubric scoring, prompt testing (see toolkit below)
 - ⏱️ **Availability:** 40+ hours per week for remote AI evaluation and QA work
+
+
+## Publications (self-published, 2026)
+
+Full-text articles in [publications](https://github.com/Chim-nonso/publications) — author-published, not peer-reviewed:
+
+1. [Evaluating Medical AI for Safety](https://github.com/Chim-nonso/publications/blob/main/01-medical-ai-safety-evaluation-framework.md)
+2. [Rubric Design and Audit for Annotation QA](https://github.com/Chim-nonso/publications/blob/main/02-annotation-qa-rubric-design-audit.md)
+3. [Prompt Injection and Multimodal QA](https://github.com/Chim-nonso/publications/blob/main/03-prompt-injection-multimodal-qa-security.md)
+4. [Public Health AI in Nigeria](https://github.com/Chim-nonso/publications/blob/main/04-public-health-ai-nigeria-equity-evaluation.md)
+
+Google Scholar: https://scholar.google.com/citations?hl=en&user=lBHkNLEAAAAJ
 - 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/victor-chukwuma-143141449/)
 
 ## Portfolio sample tasks & code
