@@ -1,16 +1,42 @@
-## Hi there 👋
+# Victor Chinonso Chukwuma
 
-<!--
-**Chim-nonso/Chim-nonso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Evaluation & QA Specialist** · Jos, Nigeria
 
-Here are some ideas to get you started:
+I evaluate AI systems for accuracy, safety, instruction-following, and rubric compliance. My background combines computer science, advanced AI training, and medical studies in progress — a useful mix for general, multimodal, and biomedical AI evaluation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 **Current focus:** AI evaluation, annotation QA, rubric auditing, multimodal QA, and biomedical / medical AI safety evaluation
+- 🎓 **Education:** BSc Computer Science · Diploma in Advanced AI Training, Jos (2022–2023) · MBBS in progress
+- 🧪 **Platform experience:** Turing · iMerit · TELUS Digital · Appen · Mercor
+- ⏱️ **Availability:** 40+ hours per week for remote AI evaluation and QA work
+- 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/victor-chukwuma-143141449/)
+
+## Portfolio sample tasks
+
+All samples below are anonymized and synthetic. They contain no confidential, client, platform, or patient material.
+
+| Sample | What it demonstrates |
+|---|---|
+| [Annotation QA & Rubric Audit](https://github.com/Chim-nonso/annotation-qa-rubric-audit) | Rubric design, edge-case adjudication, inter-rater consistency checks, and audit trails |
+| [Multimodal QA & Prompt-Injection Security](https://github.com/Chim-nonso/multimodal-qa-prompt-injection-security) | Image–text consistency checks, visual grounding, and prompt-injection / instruction-hierarchy testing |
+| [Biomedical AI Evaluation & Medical Safety](https://github.com/Chim-nonso/biomedical-ai-evaluation-medical-safety) | Medical AI safety review, clinical-accuracy checks, escalation and disclaimer assessment |
+
+## Core skills
+
+- **AI evaluation & QA:** response ranking, factuality and hallucination checks, instruction-following, tone and policy compliance
+- **Annotation quality:** guideline interpretation, label consistency, disagreement analysis, QA sampling and feedback
+- **Rubric work:** criterion design, weighted scoring, borderline-case reasoning, audit documentation
+- **Multimodal evaluation:** image–text alignment, OCR and visual-detail verification, cross-modal contradiction detection
+- **AI safety & security:** prompt-injection testing, instruction hierarchy, refusal and safe-completion assessment
+- **Biomedical evaluation:** medical terminology, clinical reasoning checks, safety escalation, uncertainty communication
+
+## How I work
+
+1. Read the rubric literally before judging — score against the stated criteria, not personal preference.
+2. Separate factual, safety, and style failures so each can be fixed independently.
+3. Document borderline decisions with a short, reproducible rationale.
+4. Flag ambiguous guidelines with concrete examples instead of guessing silently.
+5. Keep all client and platform material confidential; public samples are anonymized or synthetic.
+
+---
+
+*Open to remote AI evaluation, annotation QA, and biomedical AI review opportunities — connect on [LinkedIn](https://www.linkedin.com/in/victor-chukwuma-143141449/).*
